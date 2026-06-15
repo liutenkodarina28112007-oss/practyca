@@ -1,0 +1,14 @@
+C:\Users\Asus\Desktop\практика\GamingStatsList\bin\Debug\net10.0\GamingStatsList.exe
+C:\Users\Asus\Desktop\практика\GamingStatsList\bin\Debug\net10.0\GamingStatsList.deps.json
+C:\Users\Asus\Desktop\практика\GamingStatsList\bin\Debug\net10.0\GamingStatsList.runtimeconfig.json
+C:\Users\Asus\Desktop\практика\GamingStatsList\bin\Debug\net10.0\GamingStatsList.dll
+C:\Users\Asus\Desktop\практика\GamingStatsList\bin\Debug\net10.0\GamingStatsList.pdb
+C:\Users\Asus\Desktop\практика\GamingStatsList\obj\Debug\net10.0\GamingStatsList.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\Desktop\практика\GamingStatsList\obj\Debug\net10.0\GamingStatsList.AssemblyInfoInputs.cache
+C:\Users\Asus\Desktop\практика\GamingStatsList\obj\Debug\net10.0\GamingStatsList.AssemblyInfo.cs
+C:\Users\Asus\Desktop\практика\GamingStatsList\obj\Debug\net10.0\GamingStatsList.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Desktop\практика\GamingStatsList\obj\Debug\net10.0\GamingStatsList.dll
+C:\Users\Asus\Desktop\практика\GamingStatsList\obj\Debug\net10.0\refint\GamingStatsList.dll
+C:\Users\Asus\Desktop\практика\GamingStatsList\obj\Debug\net10.0\GamingStatsList.pdb
+C:\Users\Asus\Desktop\практика\GamingStatsList\obj\Debug\net10.0\GamingStatsList.genruntimeconfig.cache
+C:\Users\Asus\Desktop\практика\GamingStatsList\obj\Debug\net10.0\ref\GamingStatsList.dll

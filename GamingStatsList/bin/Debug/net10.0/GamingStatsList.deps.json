@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "GamingStatsList/1.0.0": {
+        "runtime": {
+          "GamingStatsList.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GamingStatsList/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
